@@ -1,0 +1,71 @@
+### ============ 通用 ============ ###
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.env
+.env.local
+
+### ============ Spring Boot / Java 后端（Eclipse） ============ ###
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+*.war
+
+# Eclipse
+.settings/
+.classpath
+.project
+.factorypath
+bin/
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDEA（如果后续用 IDEA 打开）
+.idea/
+*.iml
+*.iws
+out/
+
+# 敏感配置（含数据库密码等，如有需要可改用 application-example.yml 模板提交）
+application-local.yml
+application-local.properties
+*.env
+
+### ============ HarmonyOS / DevEco Studio 前端 ============ ###
+# 构建产物
+build/
+.hvigor/
+.cxx/
+node_modules/
+
+# DevEco Studio 本地配置与缓存
+.idea/
+local.properties
+*.hap
+*.app
+*.hsp
+
+# 签名文件（切勿上传证书私钥）
+*.p12
+*.cer
+*.p7b
+*.csr
+
+# 依赖锁定文件缓存（按需保留，一般 oh-package-lock.json5 建议保留以保证依赖版本一致）
+# oh_modules/ 是鸿蒙的依赖安装目录，类似 node_modules，体积大且可通过安装命令重新生成
+oh_modules/
+
+### ============ MySQL / 数据库 ============ ###
+*.sql.bak
+
+### ============ 文档与压缩包（如不需要纳入版本管理） ============ ###
+# 如果你想把 PDF 报告也提交到仓库，删除下面这行即可
+# *.pdf
+*.zip
+*.rar
